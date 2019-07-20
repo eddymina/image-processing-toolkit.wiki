@@ -57,7 +57,7 @@ General FFT Observations:
 
 
 <p align="center"> 
-<img src="https://github.com/eddymina/image-processing-toolkit/tree/master/images/understanding_ffts.png">
+<img src="https://github.com/eddymina/image-processing-toolkit/blob/master/images/understanding_ffts.png">
 </p>
 
 - vertical stripes ~ horizontally-oriented frequencies
@@ -65,7 +65,7 @@ General FFT Observations:
 - Images with both horizontal and vertical features have both vertical and horizontal components in FFT
 
 <p align="center"> 
-<img src="https://github.com/eddymina/image-processing-toolkit/tree/master/images/high_low_freq.png">
+<img src="https://github.com/eddymina/image-processing-toolkit/blob/master/images/high_low_freq.png">
 </p>
 
 - high frequencies are far from the origin, lower are closer 
@@ -98,7 +98,7 @@ imp.im_subplot(ims,titles=titles,suptitle='Noise') #compare
 
 ```
 <p align="center"> 
-<img src="https://github.com/eddymina/image-processing-toolkit/tree/master/images/noise.png">
+<img src="https://github.com/eddymina/image-processing-toolkit/blob/master/images/noise.png">
 </p>
 
 ```python
@@ -113,7 +113,7 @@ imp.im_subplot(ffts,titles=titles,
 
 ```
 <p align="center"> 
-<img src="https://github.com/eddymina/image-processing-toolkit/tree/master/images/noise_fft.png">
+<img src="https://github.com/eddymina/image-processing-toolkit/blob/master/images/noise_fft.png">
 </p>
 
 
