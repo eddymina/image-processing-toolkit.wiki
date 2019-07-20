@@ -8,13 +8,8 @@ Noise Distribution Class :: `im_noise(img)`
 
 
 
-<p align="center"> 
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;P\left( x \right) = \frac{{e^{ - \lambda } \lambda ^x }}{{x!}}" />
 
-
-
-<img src="https://latex.codecogs.com/svg.latex?\Large&space;x=\[P\left( x \right) = \frac{{e^{ - \lambda } \lambda ^x }}{{x!}}\]">
-
-</p>
 
 
 
