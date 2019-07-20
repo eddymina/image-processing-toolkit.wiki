@@ -8,4 +8,6 @@ Noise Distribution Class :: `im_noise(img)`
 - Poisson: 
 
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=f(k; \lambda)=\frac{\lambda^k e^{-\lambda}}{k!}
+
+
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=m_0c^2
