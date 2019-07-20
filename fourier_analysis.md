@@ -10,4 +10,4 @@ Noise Distribution Class :: `im_noise(img)`
 
 
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=P\left( x \right) = \frac{{e^{ - \lambda } \lambda ^x }}{{x!}}
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\frac{{e^{ - \lambda } \lambda ^x }}{{x!}}
