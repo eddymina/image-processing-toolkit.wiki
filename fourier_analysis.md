@@ -11,4 +11,3 @@ Noise Distribution Class :: `im_noise(img)`
 
 
 
-[[https://github.com/eddymina/image-processing-toolkit/blob/master/images/im_processing_tools.png|alt=octocat]]
