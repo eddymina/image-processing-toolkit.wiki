@@ -9,4 +9,6 @@ Noise Distribution Class :: `im_noise(img)`
 
 
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{{e^{ - \lambda } \lambda ^x }}{{x!}}
+<p align="center"> 
+<img src="images/einstein_plots.png">
+</p>
