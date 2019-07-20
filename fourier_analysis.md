@@ -4,5 +4,8 @@ Fourier analysis toolkit with noise introduction, spectral analysis, high/low/pa
 
 Noise Distribution Class :: `im_noise(img)`
 
-- Gaussian: $f(k; \lambda)=\frac{\lambda^k e^{-\lambda}}{k!}$
+- Gaussian: ![f1] 
 - Poisson: 
+
+
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=$f(k; \lambda)=\frac{\lambda^k e^{-\lambda}}{k!}$
