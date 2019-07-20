@@ -9,6 +9,6 @@ Noise Distribution Class :: `im_noise(img)`
 
 
 
-<p align="center"> 
-<img src="images/einstein_plots.png">
-</p>
+
+
+[[https://github.com/eddymina/image-processing-toolkit/blob/master/images/im_processing_tools.png|alt=octocat]]
