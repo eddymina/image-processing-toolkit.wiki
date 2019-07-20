@@ -7,7 +7,7 @@ Noise Distribution Class :: `im_noise(img)`
 - Poisson: 
 
 
-![f1] \[P\left( x \right) = \frac{{e^{ - \lambda } \lambda ^x }}{{x!}}\]
+
 \[P\left( x \right) = \frac{{e^{ - \lambda } \lambda ^x }}{{x!}}\]
 
 
