@@ -33,5 +33,5 @@ imp.im_subplot(ims,shape=[3,3],titles=titles,suptitle="Some Tools in Color_Adjus
 ```
 
 <p align="center"> 
-<img src="https://github.com/eddymina/image-processing-toolkit/blob/master/einstein_plots.png">
+<img src="https://github.com/eddymina/image-processing-toolkit/blob/master/images/einstein_plots.png">
 </p>
