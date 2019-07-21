@@ -23,7 +23,7 @@ from image_processing  import im_processing,color_adjust,im_processing
 import matplotlib.pyplot as plt
 import numpy as np
 
-img = imp.cv_read('images/einstein.jpg',RGB=True) #load RGB
+img = imp.cv_read('images/einstein.jpg','RGB') #load RGB
 
 gray= color_adjust.rgb2gray(img)
 
