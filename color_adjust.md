@@ -1,5 +1,21 @@
 Color adjustment module with various functions including RGB conversion
 
+intensity_plot(img):
+
+
+
+def rgb2gray(rgb):
+
+def rgb2bgr(RGB):
+
+def bgr2rgb(BGR):
+
+def rgb2yiq(RGB,norm=True)
+
+color_isolation(img)
+
+mean_subtraction(img,sig=1)
+
 ```python
 
 import image_processing as imp
