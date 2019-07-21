@@ -85,35 +85,81 @@ Basic Image Subplotting Function.
 - Output:
      - im subplot 
 ```python
-img1 = im_processing.cv_read('images/img_1.jpg',color_scale='GRAY') #load RGB
+img1 = im_processing.cv_read('images/img_1.jpg',color_scale='GRAY') #load GRAY
 img10 = im_processing.cv_read('images/img_10.jpg',color_scale='RGB') #load RGB
 im_processing.im_subplot(ims=[img1,img10],shape=[1,2], titles=['img1 gray','img10 colored'])
 ```
 
 ---
-##### `im_subplot(ims,shape=None,titles=None,cmap= 'gray',suptitle=None,plot=True)`::	
-Basic Image Subplotting Function. 
+##### `resize(image, width = None, height = None, inter = cv2.INTER_AREA)`::	
+Image Resizing Functon 
 
 - Input:
-     - ims:: list of images (np.array). 
-     - shape:: list of len 2 ie [1,2] is a subplot of one row 2 cols. Default = [1,len(ims)]
-     - titles:: images titles (optional)
-     - cmap:: default gray. Allows colors and grays to plot easier 
-     - suptitle:: overhead title for all plots  
-     - plot:: True --> show plot 
+     - image:: image (np.array). 
+     - width:: desired new width 
+     - height:: desired new width 
+     - inter:: interpolaton method (default cv2.INTER_AREA)
+
+***Function works based on height and width ratio***
+
+width/height = image.shape[0]/image.shape[1]
+
+- Therefore if width == None:
+    - width = image.shape[0]/image.shape[1] * height 
+- Else if height == None:
+    - height = width/(image.shape[0]/image.shape[1])
 
 - Output:
-     - im subplot 
+     - resized image (np.array)
 ```python
-img1 = im_processing.cv_read('images/img_1.jpg',color_scale='GRAY') #load RGB
-img10 = im_processing.cv_read('images/img_10.jpg',color_scale='RGB') #load RGB
-im_processing.im_subplot(ims=[img1,img10],shape=[1,2], titles=['img1 gray','img10 colored'])
+>> img = im_processing.cv_read('images/img_1.jpg') #load RGB
+>> print(img.shape)
+(491, 640, 3)
+>> print(im_processing.resize(img,height=100).shape)
+(100, 130, 3)
 ```
 
+---
+##### `crop(img, x_left=0,x_right=0,y_bot=0,y_up=0)`::	
+Crop an image
 
-`cut(img,thresh=90)`
+- Input:
+     - img:: image (np.array). 
+     - x_left:: (int) how much to cut in from left to right along x axis 
+     - x_right:: (int) how much to cut in from right to left along x axis     
+     - y_bot:: (int) how much to cut in from bottom to top along y axis   
+     - y_up:: (int) how much to cut in from top to bottom along y axis 
+  
+- Output:
+     - cropped image (np.array)
+```python
+>> img = im_processing.cv_read('images/img_1.jpg') #load RGB
+>> print(img.shape)
+(491, 640, 3)
+>> print(im_processing.crop(img, x_left=100,y_bot=100).shape)
+(391, 540, 3)
+```
+---
+##### `pad_with(img, pad_len=2, val=10)`::	
+Pad image with set pad length and value 
 
-`resize(image, width = None, height = None, inter = cv2.INTER_AREA)`
+- Input:
+     - img:: color/gray image (np.array) 
+     - pad_len:: (int) thickness of padding (0 will just return the image)
+     - val:: (int) value of padding 
+  
+- Output:
+     - padded image (np.array)
+```python
+>> img = im_processing.cv_read('images/img_1.jpg') #load RGB
+>> print(img.shape)
+(491, 640, 3)
+>> print(im_processing.pad_with(img, pad_len=10, val=0).shape)#zero padding 
+(511, 660, 3)
+```
+
+### Putting it together 
+
 ```python
 import image_processing as imp 
 from image_processing  import im_processing,color_adjust #general image processing 
