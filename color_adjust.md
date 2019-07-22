@@ -27,12 +27,17 @@ Generates a intensity plot
 "Image must be 2D grey scale... Gray Scaling..." 
 Resizing (491, 640)....... New Shape (245, 320)
 ```
-Below are image and FFT intensity plot examples
+Below are image intensity plot examples
 
 <p float="left">
-  <img src= "https://github.com/eddymina/image-processing-toolkit/blob/master/images/intensity1.png" width="300" />
-  <img src= "https://github.com/eddymina/image-processing-toolkit/blob/master/images/intensity2.png" width="300" />
-  <img src= "https://github.com/eddymina/image-processing-toolkit/blob/master/images/intensity3.png" width="300" />
+  <img src= "https://github.com/eddymina/image-processing-toolkit/blob/master/images/intensity1.png" width="500" />
+  <img src= "https://github.com/eddymina/image-processing-toolkit/blob/master/images/intensity_plot.png" width="300" />
+
+.... and some fast fourier transform (see [module](https://github.com/eddymina/image-processing-toolkit/wiki/fourier_analysis)) intensity plot examples
+
+
+  <img src= "https://github.com/eddymina/image-processing-toolkit/blob/master/images/intensity2.png" width="450" />
+  <img src= "https://github.com/eddymina/image-processing-toolkit/blob/master/images/intensity3.png" width="450" />
 </p>
 
 def rgb2gray(rgb):
