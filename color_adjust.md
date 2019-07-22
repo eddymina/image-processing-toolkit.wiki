@@ -1,8 +1,35 @@
 Color adjustment module with various functions including RGB conversion
 
-intensity_plot(img):
+```python
+import image_processing as imp
+from image_processing  import im_processing,color_adjust
+```
+----
+##### CLASS `intensity_plot(self,img,resize=.5,cmap='plasma'):::`	
+Generates a intensity plot 
+- Input:
+     - img:: image nd numpy array. Must be gray scaled. If not, autonomously done 
+     - resize:: resizing factor. Float in range [0,1] or can be None for no image resize. Matplolib surface function is very computationally expensive and resizing is strongly suggested. 
+     - cmap:: matplotlib cmap ['viridis', 'plasma', 'inferno', 'magma', 'cividis'] 
 
+###### `.show(self,view=(85, 0),title='Pixel Intensity',figsize=(15,10),plot=True)`::
+- Input:
+     - view:: 1x2 array,list,tuple - (vertical axis angle of rotation, horizontal axis angle of rotation)
+     - title:: img title 
+     - figsize = figure size 
+     - plot:: plot figure  
+- Output:
+     - Intensity plot 
 
+```python 
+img = im_processing.cv_read('images/img_1.jpg','GRAY')
+color_adjust.intensity_plot(fft,resize=.5).show(view=(70, 10))
+```
+Below are image and FFT intensity plot examples
+
+<p align="center"> 
+<img src="https://github.com/eddymina/image-processing-toolkit/blob/master/images/intensty1.png">
+</p>
 
 def rgb2gray(rgb):
 
