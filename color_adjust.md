@@ -27,7 +27,6 @@ Generates a intensity plot
 "Image must be 2D grey scale... Gray Scaling..."
 Resizing (491, 640)....... New Shape (245, 320)
 ```
-
 Below are image and FFT intensity plot examples
 
 <p float="left">
