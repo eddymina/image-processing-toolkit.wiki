@@ -10,5 +10,7 @@ All algos are written with as little libraries as possible to get better sense o
 
 Coming soon: more Fourier analysis, segmentation, and PyTorch dependences
 
+### Check out modules!                                            ------------------------------------------>
+
 ![alt text](https://github.com/eddymina/image-processing-toolkit/blob/master/images/endo_cells2.0.jpg)
 
