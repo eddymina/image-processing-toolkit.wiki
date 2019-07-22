@@ -48,7 +48,7 @@ plt.title('Grey Scale "Spectrum"')
 ```
 
 
-![png](output_5_1.png)
+![png](https://github.com/eddymina/image-processing-toolkit/blob/master/images/intro_ims/output_5_1.png)
 
 
 ### Color in images?
@@ -79,7 +79,7 @@ im_subplot([dumb_image,dumb_image_color],shape=[1,2],titles=titles)
 ```
 
 
-![png](output_7_0.png)
+![png](https://github.com/eddymina/image-processing-toolkit/blob/master/images/intro_ims/output_7_0.png)
 
 
 ### Other Colors 
@@ -133,7 +133,7 @@ color_isolation(data.immunohistochemistry())
 ```
 
 
-![png](output_10_0.png)
+![png](https://github.com/eddymina/image-processing-toolkit/blob/master/images/intro_ims/output_10_0.png)
 
 
 ## Converting from RGB --> Grey Scale 
@@ -163,7 +163,7 @@ plt.show()
 ```
 
 
-![png](output_12_0.png)
+![png](https://github.com/eddymina/image-processing-toolkit/blob/master/images/intro_ims/output_12_0.png)
 
 
 
@@ -188,13 +188,6 @@ np.array_equal(convolve2d(image, kernel),convolve(image, kernel))
 ```
 
 
-
-
-    False
-
-
-
-
 ```python
 %%time
 convolve(image, kernel)
@@ -204,8 +197,6 @@ convolve(image, kernel)
     Wall time: 675 µs
 
 
-
-
 ```python
 %%time
 convolve2d(image, kernel)
@@ -213,8 +204,6 @@ convolve2d(image, kernel)
 
     CPU times: user 214 ms, sys: 1.51 ms, total: 216 ms
     Wall time: 215 ms
-
-
 
 ## Image Zoom 
 
@@ -243,7 +232,7 @@ plt.show()
 ```
 
 
-![png](output_18_0.png)
+![png](https://github.com/eddymina/image-processing-toolkit/blob/master/images/intro_ims/output_18_0.png)
 
 
 ## Image Resolution 
@@ -292,7 +281,7 @@ plt.imshow(bit_adj,cmap='gray')
 ```
 
 
-![png](output_21_1.png)
+![png](https://github.com/eddymina/image-processing-toolkit/blob/master/images/intro_ims/output_21_1.png)
 
 
 # Canny Edge Detection Algorithm 
@@ -330,7 +319,7 @@ im_subplot([coffee_gray,smoothed],[1,2])
 ```
 
 
-![png](output_24_0.png)
+![png](https://github.com/eddymina/image-processing-toolkit/blob/master/images/intro_ims/output_24_0.png)
 
 
 ## Gradient Calculation 
@@ -370,7 +359,7 @@ plot_grey(sobel_filters(smoothed)[0])
 ```
 
 
-![png](output_26_0.png)
+![png](https://github.com/eddymina/image-processing-toolkit/blob/master/images/intro_ims/output_26_0.png)
 
 
 ## Non-Maximum Suppresion 
@@ -433,11 +422,10 @@ grads, thetas= sobel_filters(smoothed)
 suppressed = non_max_suppression(grads, thetas)
 plot_grey(suppressed)
 
-#https://www.pyimagesearch.com/2018/07/19/opencv-tutorial-a-guide-to-learn-opencv/
 ```
 
 
-![png](output_28_0.png)
+![png](https://github.com/eddymina/image-processing-toolkit/blob/master/images/intro_ims/output_28_0.png)
 
 
 ## Double thresholding
@@ -481,7 +469,7 @@ plot_grey(threshold(suppressed)[0])
 ```
 
 
-![png](output_30_0.png)
+![png](https://github.com/eddymina/image-processing-toolkit/blob/master/images/intro_ims/output_30_0.png)
 
 
 ## Hystersis 
@@ -515,5 +503,5 @@ plot_grey(hysteresis(threshold(suppressed)[0],weak=25.0))
 ```
 
 
-![png](output_32_0.png)
+![png](https://github.com/eddymina/image-processing-toolkit/blob/master/images/intro_ims/output_32_0.png)
 
