@@ -3,7 +3,7 @@ Welcome to the image-processing-toolkit wiki!
 
 (beta)
 
-                                          Check out modules!            ---------------->
+                                       Check out modules!               ---------------->
 
 
 This is a simple image processing tool kit. It works by creating useful functions as well making pre-trained classifiers easy to use. 
