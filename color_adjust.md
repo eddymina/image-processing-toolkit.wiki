@@ -27,9 +27,10 @@ color_adjust.intensity_plot(fft,resize=.5).show(view=(70, 10))
 ```
 Below are image and FFT intensity plot examples
 
-<p align="center"> 
-<img src="https://github.com/eddymina/image-processing-toolkit/blob/master/images/intensty1.png">
-</p>
+Solarized dark             |  Solarized Ocean
+:-------------------------:|:-------------------------:
+![]("https://github.com/eddymina/image-processing-toolkit/blob/master/images/intensity1.png")  |  ![]("https://github.com/eddymina/image-processing-toolkit/blob/master/images/intensity2.png")
+
 
 def rgb2gray(rgb):
 
