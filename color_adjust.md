@@ -9,7 +9,7 @@ from image_processing  import im_processing,color_adjust
 Generates a intensity plot 
 - Input:
      - img:: image nd numpy array. Must be gray scaled. If not, autonomously done 
-     - resize:: resizing factor. Float in range [0,1] or can be None for no image resize. Matplolib surface function is very computationally expensive and resizing is strongly suggested. 
+     - resize:: resizing factor. Float in range [0,1] or can be None for no image resize. Matplotlib surface function is very computationally expensive and resizing is strongly suggested. 
      - cmap:: matplotlib cmap ['viridis', 'plasma', 'inferno', 'magma', 'cividis'] 
 
 ###### `.show(self,view=(85, 0),title='Pixel Intensity',figsize=(15,10),plot=True)`::
@@ -22,17 +22,17 @@ Generates a intensity plot
      - Intensity plot 
 
 ```python 
->> img = im_processing.cv_read('images/img_1.jpg','GRAY')
->> color_adjust.intensity_plot(img,resize=.5).show(view=(70, 10))
-"Image must be 2D grey scale... Gray Scaling..."
+>> img = im_processing.cv_read('images/img_1.jpg','RBG') #load RGB 
+>> color_adjust.intensity_plot(img,resize=.5).show(view=(70, 10)) #will automatically gray scale and then plot pixels
+"Image must be 2D grey scale... Gray Scaling..." 
 Resizing (491, 640)....... New Shape (245, 320)
 ```
 Below are image and FFT intensity plot examples
 
 <p float="left">
-  <img src= "https://github.com/eddymina/image-processing-toolkit/blob/master/images/intensity1.png" width="320" />
-  <img src= "https://github.com/eddymina/image-processing-toolkit/blob/master/images/intensity2.png" width="320" />
-  <img src= "https://github.com/eddymina/image-processing-toolkit/blob/master/images/intensity3.png" width="320" />
+  <img src= "https://github.com/eddymina/image-processing-toolkit/blob/master/images/intensity1.png" width="300" />
+  <img src= "https://github.com/eddymina/image-processing-toolkit/blob/master/images/intensity2.png" width="300" />
+  <img src= "https://github.com/eddymina/image-processing-toolkit/blob/master/images/intensity3.png" width="300" />
 </p>
 
 def rgb2gray(rgb):
