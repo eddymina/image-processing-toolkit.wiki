@@ -35,9 +35,42 @@ Below are image intensity plot examples
 
 .... and some fast fourier transform (see [module](https://github.com/eddymina/image-processing-toolkit/wiki/fourier_analysis)) intensity plot examples
 
-
   <img src= "https://github.com/eddymina/image-processing-toolkit/blob/master/images/intensity2.png" width="300" />
   <img src= "https://github.com/eddymina/image-processing-toolkit/blob/master/images/intensity3.png" width="300" />
+</p>
+
+---
+##### `plot_hist(gray,hist_density_thresh=None,show=True)`::	
+Generates an image histogram pixel intensities. An shows ratio of images above thresh. 
+
+- Input:
+     - im:: gray/colored RGB image (np.array). Colored images are automatically gray scaled 
+     - hist_density_thresh:: None. Else int in range [0, 255] that shows desired threshold
+     - show:: show plot 
+
+- Output:
+     - histogram plot 
+```python
+img = im_processing.cv_read('images/img_10.jpg',color_scale='GRAY') #load RGB
+color_adjust.plot_hist(img,hist_density_thresh=128) #plot hist
+```
+
+<p align="center"> 
+<img src= "https://github.com/eddymina/image-processing-toolkit/blob/master/images/histogram.png" width="500" />
+
+```python
+img = im_processing.cv_read('images/img_10.jpg',color_scale='RGB') #load RGB
+color_adjust.plot_hist(img,hist_density_thresh=128) #plot hist
+```  
+<p align="center"> 
+<img src= "https://github.com/eddymina/image-processing-toolkit/blob/master/images/color_hist1.png" width="500" />
+
+```python
+img = im_processing.cv_read('images/img_10.jpg',color_scale='RGB') #load RGB
+color_adjust.plot_hist(img) #plot hist overlapping 
+```
+<p align="center"> 
+<img src= "https://github.com/eddymina/image-processing-toolkit/blob/master/images/color_hist2.png" width="500" />
 </p>
 
 def rgb2gray(rgb):
