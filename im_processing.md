@@ -55,22 +55,6 @@ img = imp.im_processing.cv_read('images/img_10.jpg') #load RGB
 img = imp.im_processing.cv_plot(img) #plot img
 ```
 ---
-##### `plot_hist(gray,hist_density_thresh=None,show=True)`::	
-Generates an image histogram pixel intensities. An shows ratio of images above thresh. 
-
-- Input:
-     - im:: gray scaled image (np.array). Colored images are automatically gray scaled 
-     - hist_density_thresh:: None. Else int in range [0, 255] that shows desired threshold
-     - show:: show plot 
-
-- Output:
-     - histogram plot 
-```python
-img = imp.im_processing.cv_read('images/img_10.jpg',color_scale='GRAY') #load RGB
-img = im_processing.plot_hist(img,hist_density_thresh=128) #plot hist
-```
-[[https://github.com/eddymina/image-processing-toolkit/blob/master/images/histogram.png|alt=octocat]]
----
 ##### `im_subplot(ims,shape=None,titles=None,cmap= 'gray',suptitle=None,plot=True)`::	
 Basic Image Subplotting Function. 
 
