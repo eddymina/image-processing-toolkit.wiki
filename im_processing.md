@@ -51,8 +51,8 @@ Simple cv based image plotter. Plots grays and colored images easier without hav
 - Output:
      - image plot
 ```python
-img = imp.im_processing.cv_read('images/img_10.jpg') #load RGB
-img = imp.im_processing.cv_plot(img) #plot img
+img = im_processing.cv_read('images/img_10.jpg') #load RGB
+img = im_processing.cv_plot(img) #plot img
 ```
 ---
 ##### `im_subplot(ims,shape=None,titles=None,cmap= 'gray',suptitle=None,plot=True)`::	
@@ -147,7 +147,6 @@ Pad image with set pad length and value
 ```python
 import image_processing as imp 
 from image_processing  import im_processing,color_adjust #general image processing 
-import matplotlib.pyplot as plt
 
 img = imp.cv_read('images/img_10.jpg',RGB=True) #load RGB 
 
