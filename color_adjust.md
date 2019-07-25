@@ -24,7 +24,7 @@ Generates a intensity plot
 ```python 
 >> img = im_processing.cv_read('images/img_1.jpg','RBG') #load RGB 
 >> color_adjust.intensity_plot(img,resize=.5).show(view=(70, 10)) #will automatically gray scale and then plot pixels
-"Image must be 2D grey scale... Gray Scaling..." 
+Image must be 2D grey scale... Gray Scaling...
 Resizing (491, 640)....... New Shape (245, 320)
 ```
 Below are image intensity plot examples
