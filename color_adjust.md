@@ -72,6 +72,7 @@ color_adjust.plot_hist(img) #plot hist overlapping
 <p align="center"> 
 <img src= "https://github.com/eddymina/image-processing-toolkit/blob/master/images/color_hist2.png" width="500" />
 </p>
+
 ----
 ##### `color_balance(img,percent=.4,to_BGR=True)::`	
 Convert RGB numpy array to individual Red Green and Blue Components 
