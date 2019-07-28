@@ -1,4 +1,7 @@
-# `deep_learning` module still in early stages!
+
+
+
+## `deep_learning` module still in early stages!
 
 ### Face Detection 
 
