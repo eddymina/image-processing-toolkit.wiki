@@ -60,7 +60,7 @@ Basic Image Subplotting Function.
 
 - Input:
      - ims:: list of images (np.array). 
-     - shape:: list of len 2 ie [1,2] is a subplot of one row 2 cols. Default = [1,len(ims)]
+     - shape:: list of len 2 ie [1,2] is a subplot of one row 2 cols. Default = [-1,4] 
      - titles:: images titles (optional)
      - cmap:: default gray. Allows colors and grays to plot easier 
      - suptitle:: overhead title for all plots  
