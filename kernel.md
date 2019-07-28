@@ -156,6 +156,11 @@ img = im_processing.cv_read('images/img_10.jpg','GRAY') #load Gray scale
 gray = kernel.canny(img).isolate()
 ```
 
+
+<p align="center"> 
+<img src= "https://github.com/eddymina/image-processing-toolkit/blob/master/images/intro_ims/output_32_0.png" width="500" />
+</p>
+
 Example Script 
 ```python 
 
