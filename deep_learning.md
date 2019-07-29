@@ -29,6 +29,11 @@ imp.plot_grey(detected) #plot grey will plot as gray scale (matplotlib style) or
 
 Yolo classifier with openCV DNN module with pretrained weights
 
+<p align="center"> 
+<img src="https://s3-ap-south-1.amazonaws.com/av-blog-media/wp-content/uploads/2017/08/09075841/temp23.png">
+</p>
+
+
 ```python
 import image_processing as imp
 from image_processing  import im_processing,color_adjust
