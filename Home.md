@@ -3,7 +3,7 @@ Welcome to the image-processing-toolkit wiki!
 
 (beta)
 
-                                       Check out modules!               ---------------->
+                                       Check out modules!           ---------------->
 
 
 ### [Link to Code](https://github.com/eddymina/image-processing-toolkit)
