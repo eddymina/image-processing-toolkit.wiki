@@ -55,14 +55,15 @@ plt.title('Grey Scale "Spectrum"')
 
 Black Pixel = 0 
 
-Grey Pixel = $\frac{2^{bpp}}{2}$ ~ 127/128
+Grey Pixel = (2^bpp)/2 ~ 127/128
 
-White Pixel = $2^{bpp}$ where bpp = bites per pixel (8 in this case) and thus white == 255
+White Pixel = 2^bpp where bpp = bites per pixel (8 in this case) and thus white == 255
 
+```
 #of bits of image = #rows x #columns x #bpp
 #of bytes of image = #rows x #columns
 #of kilobytes of image = #rows x #columns x #bpp/1024
-
+```
 --- 
 
 #### We can add color by including another dimension with 3 layers representing the magnitude of color (RGB)
