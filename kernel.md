@@ -10,6 +10,7 @@ from image_processing  import im_processing,kernel
 Apply gaussian kernel to RGB numpy array 
 
 Things to note about gaussian kernel** 
+
 A larger kernel with the same sigma will be smoother 
 
 A larger sigma with same kernel increases the variance of noise 
