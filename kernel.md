@@ -9,6 +9,11 @@ from image_processing  import im_processing,kernel
 ##### `gaussian_filter(img,kernel_size= 3 ,sigma=1,high_pass=False):::`	
 Apply gaussian kernel to RGB numpy array 
 
+Things to note about gaussian kernel** 
+A larger kernel with the same sigma will be smoother 
+
+A larger sigma with same kernel increases the variance of noise 
+
 - Input:
      - img:: Red, Green, Blue Image as Numpy array 
      - kernel_size:: square kernel 
