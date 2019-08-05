@@ -73,7 +73,78 @@ img1 = im_processing.cv_read('images/img_1.jpg',color_scale='GRAY') #load GRAY
 img10 = im_processing.cv_read('images/img_10.jpg',color_scale='RGB') #load RGB
 im_processing.im_subplot(ims=[img1,img10],shape=[1,2], titles=['img1 gray','img10 colored'])
 ```
+---
+##### CLASS: `im_stats(img)`::	
+Currently works for a single image --> support to multiple images coming soon 
+Provides rms,mean,std,and other distribution info for a single img
 
+See source code for more indepth functions 
+
+- Input:
+     - img:: img/channel (np.array)
+##### `.describe_all(per_channel=True)`
+- Input:
+     - per_channel:: set to true for per channel stats. Only works for colored imgs
+   
+- Output:
+     - General, Distribution Stats, and Percentile Stats 
+
+```python
+>> img1 = im_processing.cv_read('images/img_1.jpg',color_scale='RGB') #load GRAY
+>> im_processing.im_stats(img1).describe_all(per_channel=True)
+```
+```
+########## Image Stats ##########
+Image Size (394, 640, 3) ---> (Colored Image)
+
+ -+---------Channel-------+ 1 
+
+Min: 0
+Max: 255
+RMS: 10.29
+----------------------
+Distribution:
+Intensity: 106.59 +/- 49.32
+36.02% of pixels > 127.5
+----------------------
+Percentiles:
+25% | 22.14% of pixels (~ 0 < i < 63.75)
+50% | 41.84% of pixels (~ 63.75 < i < 127.5)
+75% | 53.77% of pixels (~ 127.5 < i < 191.25)
+100%| 46.14% of pixels (~ 191.25 < i < 255)
+
+ -+---------Channel-------+ 2 
+
+Min: 0
+Max: 255
+RMS: 10.29
+----------------------
+Distribution:
+Intensity: 152.45 +/- 45.43
+78.95% of pixels > 127.5
+----------------------
+Percentiles:
+25% | 6.31% of pixels (~ 0 < i < 63.75)
+50% | 14.74% of pixels (~ 63.75 < i < 127.5)
+75% | 68.37% of pixels (~ 127.5 < i < 191.25)
+100%| 31.51% of pixels (~ 191.25 < i < 255)
+
+ -+---------Channel-------+ 3 
+
+Min: 0
+Max: 255
+RMS: 10.29
+----------------------
+Distribution:
+Intensity: 198.87 +/- 50.89
+89.92% of pixels > 127.5
+----------------------
+Percentiles:
+25% | 3.62% of pixels (~ 0 < i < 63.75)
+50% | 6.46% of pixels (~ 63.75 < i < 127.5)
+75% | 22.34% of pixels (~ 127.5 < i < 191.25)
+100%| 75.80% of pixels (~ 191.25 < i < 255)
+```
 ---
 ##### `resize(image, width = None, height = None, inter = cv2.INTER_AREA)`::	
 Image Resizing Functon 
