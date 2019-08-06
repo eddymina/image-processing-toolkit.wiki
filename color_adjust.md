@@ -181,7 +181,7 @@ Simply brightening by mutiplication such that brightened img= alpha*img + beta
      - RGB brightened and saturated img 
 
 ##### `auto_brighten(img,max_info_lost=.36,start_end=[.5,5],precision = .01,verbose=False)::`	
-Simply brightening by mutiplication based on the % of information the user is willing for image to list
+Simply brightening by mutiplication based on the % of information the user is willing for image to loss to oversaturation
 - Input:
      - img:: Red, Green, Blue Image as Numpy array 
      - max_info_lost:: float [0,1] ie .30 is 30% image saturation 
@@ -195,6 +195,8 @@ Simply brightening by mutiplication based on the % of information the user is wi
 >> img = im_processing.cv_read('images/img_10.jpg') #load RGB defauly
 >> bright = color_adjust.brighten(img,alpha= 1.2)
 >> auto_bright = color_adjust.auto_brighten(img,max_info_lost=.60,start_end=[.8,5],verbose=True)
+```
+```
 --
 Alpha:0.80 | Loss:0.08%
 Alpha:0.81 | Loss:1.11%
