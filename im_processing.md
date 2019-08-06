@@ -89,8 +89,33 @@ See source code for more indepth functions
 - Output:
      - General, Distribution Stats, and Percentile Stats 
 
+
+###### Works for Grays ...
 ```python
->> img1 = im_processing.cv_read('images/img_1.jpg',color_scale='RGB') #load GRAY
+>> img1 = im_processing.cv_read('images/img_1.jpg',color_scale='GRAY') #load GRAY
+>> im_processing.im_stats(img1).describe_all()
+```
+```
+########## Image Stats ##########
+Image Size (394, 640) ---> (Gray Image)
+Min: 0
+Max: 255
+RMS: 10.57
+----------------------
+Distribution:
+Intensity: 161.12 +/- 45.21
+83.75% of pixels > 127.5
+----------------------
+Percentiles:
+25% | 5.49% of pixels (~ 0 < i < 63.75)
+50% | 10.76% of pixels (~ 63.75 < i < 127.5)
+75% | 64.93% of pixels (~ 127.5 < i < 191.25)
+100%| 34.92% of pixels (~ 191.25 < i < 255)
+
+```
+###### And Colored Images
+```python
+>> img1 = im_processing.cv_read('images/img_1.jpg',color_scale='RGB') #load RGB
 >> im_processing.im_stats(img1).describe_all(per_channel=True)
 ```
 ```
